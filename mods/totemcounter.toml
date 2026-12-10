@@ -11,7 +11,7 @@ A client-side HUD for totems, ported from [TotemCounter](https://github.com/uku3
 - `/resetcounter` and `/showpops` (with an optional player name) read and clear the counts; F10 resets them too.
 - Settings on the mod's page in Options > Mods: counter on or off, position, colours, outline, experience bar, pop count instead of the carried count, nametag counter, separator.
 
-It reads the totem sounds of players near you and your own inventory, and draws on the HUD. It changes nothing in the world and sends nothing anywhere. Some servers may disallow HUD mods: check their rules first.
+It reads the totem sounds of players near you and your own inventory, and draws on the HUD. It changes nothing in the world and sends nothing anywhere. Some servers may disallow HUD mods, and this mod may trigger their anticheat: check their rules first.
 
 An unofficial port, not affiliated with uku. Original mod: https://github.com/uku3lig/totemcounter (uku, MIT License, version 1.13.0+mc26.2). The port keeps the original's MIT licence text with its copyright notice, ships the original's textures and language files, and credits the original in `LICENSE` and `NOTICE.md` inside the package. The behaviour the platform cannot reproduce (counters in the tab list, text-display nametags) is listed in the repository's `PARITY.md`.
 """
