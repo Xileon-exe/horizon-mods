@@ -16,7 +16,7 @@ Vanilla shows twenty hunger points and says nothing about saturation, exhaustion
 - Ten settings with the original's names and defaults: food values in tooltips, the same always, saturation overlay, hunger restored from held food, the same for the off hand, exhaustion underlay, estimated health, vanilla animations, F3 info, and the flashing icons' maximum alpha. Each one has its tooltip and its translated label.
 - Twenty-two languages ship in the package.
 
-Multiplayer: an optional payload channel (`appleskin:food_sync`) brings the server's exhaustion, saturation and the two rules the estimate needs. Without it, exhaustion shows only where the client knows the value, and food a server has customised shows the default values.
+Multiplayer: an optional payload channel (`appleskin:food_sync`) brings the server's exhaustion, saturation and the two rules the estimate needs. Without it, exhaustion shows only where the client knows the value, and food a server has customised shows the default values. Some servers may disallow HUD mods, and this mod may trigger their anticheat: check the server's rules before you play in multiplayer.
 
 The package is WebAssembly: drop the `.hmod` into the mods folder, with no native-code approval and no recompilation.
 
