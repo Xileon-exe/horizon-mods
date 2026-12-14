@@ -41,17 +41,26 @@ cargo horizon-mod check target/horizon-mod/my_mod.hmod
 ```
 
 **Updates** come the same way: a pull request adds a version to your entry, and a reviewer reads it before it is
-published, except an owner's update of a pack (below). Only an entry's `owners` can add versions (Horizon's own former
-extras are the exception, see the archive section below), and every version
-of a mod, native or not, is reviewed, owner or not: a native mod's code runs with the player's account permissions.
+published, except an owner's update of a pack (below) and, while the repository variable `NATIVE_AUTO_MERGE` is `on`,
+an owner's update of a native mod that passes the stricter automatic inspection (below). Only an entry's `owners` can
+add versions (Horizon's own former extras are the exception, see the archive section below), and apart from those two
+exceptions every version of a mod, native or not, is reviewed, owner or not: a native mod's code runs with the
+player's account permissions.
 
 An owner's update of a `kind = "resourcepack"`, `"shader"` (`.hshader`) or `"datapack"` entry publishes without a
 reviewer once its checks pass (`owner-update.yml`); a `"shaderpack"` (a zip) is reviewed. The pull request is opened
 by an account in the entry's `owner_ids` and only adds `[[versions]]` records to that one live entry, every other
 field unchanged, and the project is not taken down. A new record goes above any record with the same `published`
 day: the index keeps a same-day tie in the entry's order, and the launcher takes the first as the newest. New
-projects, page changes and every mod version still get a person. A published file never changes: publish a new
-version.
+projects, page changes and every mod version still get a person, apart from the two exceptions above. A published
+file never changes: publish a new version.
+
+An owner's update of a native mod can publish without a reviewer too, but only while `NATIVE_AUTO_MERGE` is `on` and
+only once its whole new package passes `tools/native-subset` (`owner-update.yml`, `scripts/owner_update.py`): the
+inspection builds that tool from main, reads the package in a step that gets no token, and accepts no `unsafe` code,
+no file, network or process access and no new build inputs. `shadow` runs the inspection and reports it but never
+merges. Anything the inspection refuses, and every native update while the variable is unset or set to anything but
+`on`, waits for a reviewer.
 
 The checker reads a resource or data pack's `pack.mcmeta` and paths, so other files in it, `.wasm` or Rust sources
 included, are accepted but never loaded (a shader pack holding them is refused). In
