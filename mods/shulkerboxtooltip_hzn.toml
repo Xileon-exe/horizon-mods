@@ -1,4 +1,4 @@
-id = "shulkerboxtooltip"
+id = "shulkerboxtooltip_hzn"
 kind = "mod"
 name = "Shulker Box Tooltip"
 summary = "Shows what a shulker box, a bundle or another container holds inside its tooltip, as the original does."
@@ -22,7 +22,7 @@ owners = ["Xileon-exe"]
 owner_ids = [193354266]
 license = "MIT"
 source = "https://github.com/Xileon-exe/Shulker-Box-Tooltip_horizon"
-icon = "icons/shulkerboxtooltip.png"
+icon = "icons/shulkerboxtooltip_hzn.png"
 categories = ["utility", "storage"]
 tags = ["shulker", "tooltip", "preview", "inventory", "qol", "port"]
 
@@ -30,6 +30,6 @@ tags = ["shulker", "tooltip", "preview", "inventory", "qol", "port"]
 version = "1.0.0"
 published = "2026-12-14"
 game = "26.3"
-file = "shulkerboxtooltip.hmod"
-sha256 = "68adb7c53c6db48ad0a57b6a0e9c13a2d6351e3b8bc9bee01e4c0010ca460592"
-changelog = "First stable release, built for Horizon Nightly 2026-12-13 (`7ec3f5b`). The Tooltip type setting is obeyed: Vanilla keeps the game's tooltip and preview, Mod draws only this mod's lines, and the old None value is gone. The game's own preview image no longer stays over the mod's window. Seventeen language files. The tooltip behaviour is the one 0.2.2 shipped."
+file = "shulkerboxtooltip_hzn.hmod"
+sha256 = "2491315824d66d471b683ec56e3e7d423c9cce330b00c37f9bc1ec9d17fe60c3"
+changelog = "First stable release, built for Horizon Nightly 2026-12-13 (`7ec3f5b`). The Tooltip type setting is obeyed: Vanilla keeps the game's tooltip and preview, Mod draws only this mod's lines, and the old None value is gone. The game's own preview image no longer stays over the mod's window. Seventeen language files. The tooltip behaviour is the one 0.2.2 shipped. The package id is shulkerboxtooltip_hzn: shulkerboxtooltip is an archived id of another project, so this port is listed under its own id."
