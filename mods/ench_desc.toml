@@ -26,6 +26,14 @@ categories = ["utility"]
 tags = ["tooltip", "enchanting", "books", "translations", "port"]
 
 [[versions]]
+version = "1.0.3"
+published = "2026-12-14"
+game = "26.3"
+file = "enchantment_descriptions.hmod"
+sha256 = "a3af83db08b92b29afae26012e553eac55a38a2357f716701db0a0259064db28"
+changelog = "Rebuilt for Horizon Nightly 2026-12-13 (`7ec3f5b`), the build installed and loaded in the game; the descriptions, the switch, the config file and the 25 language files are unchanged since 1.0.2."
+
+[[versions]]
 version = "1.0.2"
 published = "2026-12-13"
 game = "26.3"
