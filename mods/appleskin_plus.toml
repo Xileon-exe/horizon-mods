@@ -3,6 +3,9 @@ kind = "mod"
 name = "AppleSkin +"
 summary = "The full AppleSkin HUD: saturation, exhaustion, held-food preview, estimated health, tooltips, F3."
 description = """
+https://github.com/Xileon-exe/appleskin_horizon
+Original mod: https://github.com/squeek502/AppleSkin
+
 AppleSkin + is the complete AppleSkin experience for Horizon: the food numbers vanilla keeps hidden, drawn on the HUD and in tooltips.
 
 Vanilla shows twenty hunger points and says nothing about saturation, exhaustion, the food in your hand or what it will do for your health. This port follows AppleSkin's own logic for all of it. The registry already lists `appleskin_hzn`, which draws the saturation overlay and the food values in tooltips; this port goes further: the exhaustion underlay, the held-food preview with its estimated health, the F3 entry, the original's ten settings with their tooltips and translated labels, and an optional channel that carries the server's own numbers.
