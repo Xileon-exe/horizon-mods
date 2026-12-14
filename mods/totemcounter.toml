@@ -3,6 +3,9 @@ kind = "mod"
 name = "Totem Counter"
 summary = "Counts the totems each player has popped on their nametag, and the totems you carry."
 description = """
+https://github.com/Xileon-exe/Totem-Counter_horizon
+Original mod: https://github.com/uku3lig/totemcounter
+
 A client-side HUD for totems, ported from [TotemCounter](https://github.com/uku3lig/totemcounter) by uku (uku3lig) to Horizon as a WebAssembly mod.
 
 - A pop count is appended to each player's nametag. A pop is counted from the totem sound that player plays on your client, so nothing is needed on the server.
