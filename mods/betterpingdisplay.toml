@@ -3,6 +3,9 @@ kind = "mod"
 name = "Better Ping Display"
 summary = "Shows each player's ping in milliseconds in the player list, instead of only the connection bars."
 description = """
+https://github.com/Xileon-exe/Better-Ping-Display_horizon
+Original mod: https://github.com/vladmarica/better-ping-display
+
 A Horizon port of [Better Ping Display](https://github.com/vladmarica/better-ping-display) by vladmarica (Quintinity), as a WebAssembly mod.
 
 - Holding the player list key shows each player's ping as a number in milliseconds, in that player's own ping cell, right-aligned inside the row.
