@@ -3,6 +3,9 @@ kind = "mod"
 name = "Shulker Box Tooltip"
 summary = "Shows what a shulker box, a bundle or another container holds inside its tooltip, as the original does."
 description = """
+https://github.com/Xileon-exe/Shulker-Box-Tooltip_horizon
+Original mod: https://github.com/MisterPeModder/ShulkerBoxTooltip
+
 A Horizon port of [Shulker Box Tooltip](https://github.com/MisterPeModder/ShulkerBoxTooltip) by MisterPeModder, as a WebAssembly mod.
 
 - Hover a shulker box, a bundle, a chest, a barrel, a furnace, a hopper or any item with a `minecraft:container` component and its contents appear in the tooltip, with the original's window, colours and key hints.
@@ -31,5 +34,5 @@ version = "1.0.0"
 published = "2026-12-14"
 game = "26.3"
 file = "shulkerboxtooltip_hzn.hmod"
-sha256 = "2491315824d66d471b683ec56e3e7d423c9cce330b00c37f9bc1ec9d17fe60c3"
+sha256 = "7a9b20f61e291267ad562458eec6b3d04c702a9974442015afce97966af03122"
 changelog = "First stable release, built for Horizon Nightly 2026-12-13 (`7ec3f5b`). The Tooltip type setting is obeyed: Vanilla keeps the game's tooltip and preview, Mod draws only this mod's lines, and the old None value is gone. The game's own preview image no longer stays over the mod's window. Seventeen language files. The tooltip behaviour is the one 0.2.2 shipped. The package id is shulkerboxtooltip_hzn: shulkerboxtooltip is an archived id of another project, so this port is listed under its own id."
