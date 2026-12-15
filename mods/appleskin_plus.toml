@@ -17,7 +17,7 @@ Vanilla shows twenty hunger points and says nothing about saturation, exhaustion
 - An F3 entry with hunger, saturation and exhaustion.
 - Estimated health follows the world's rules and the difficulty when the server sends them.
 - Ten settings with the original's names and defaults: food values in tooltips, the same always, saturation overlay, hunger restored from held food, the same for the off hand, exhaustion underlay, estimated health, vanilla animations, F3 info, and the flashing icons' maximum alpha. Each one has its tooltip and its translated label.
-- Twenty-two languages ship in the package.
+- Twenty-five languages ship in the package.
 
 Multiplayer: an optional payload channel (`appleskin:food_sync`) brings the server's exhaustion, saturation and the two rules the estimate needs. Without it, exhaustion shows only where the client knows the value, and food a server has customised shows the default values. Some servers may disallow HUD mods, and this mod may trigger their anticheat: check the server's rules before you play in multiplayer.
 
@@ -34,6 +34,14 @@ source = "https://github.com/Xileon-exe/appleskin_horizon"
 icon = "icons/appleskin_plus.png"
 categories = ["food", "utility"]
 tags = ["hud", "food", "saturation", "exhaustion", "hunger", "tooltip", "port"]
+
+[[versions]]
+version = "1.1.4"
+published = "2026-12-14"
+game = "26.3"
+file = "appleskin_plus.hmod"
+sha256 = "6335112819a1769923dd900cda98cb35885519e33fa9e93998ad63c0951b23ae"
+changelog = "Rebuilt for the Nightly 2026-12-13: the tooltip and the held-food preview now read the values of the stack in front of you, not only the item's default values. Ten settings, twenty-five languages."
 
 [[versions]]
 version = "1.1.0"
